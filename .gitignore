@@ -1,0 +1,22 @@
+# FILE: /.gitignore
+
+# Environment
+.env
+
+# Uploads
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+# Logs
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
