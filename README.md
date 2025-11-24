@@ -34,7 +34,7 @@ A complete multi-tenant Email & SMS Marketing SaaS platform built with pure PHP 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/SplashMarketing.git
+git clone https://github.com/ahmedsaadawi13/SplashMarketing.git
 cd SplashMarketing
 ```
 
